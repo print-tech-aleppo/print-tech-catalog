@@ -1168,6 +1168,36 @@
      "full": "images/img103-full.jpg"
     }
    ]
+  },
+  {
+   "id": "p95",
+   "category": "دروع تكريم",
+   "name": "كريستال درع ثماني BX-13",
+   "images": [
+    {
+     "thumb": "images/img104-thumb.jpg",
+     "full": "images/img104-full.jpg"
+    }
+   ],
+   "code": "BX-13",
+   "raw": "190,000 ل.س",
+   "printed": "210,000 ل.س",
+   "qty": 50
+  },
+  {
+   "id": "p96",
+   "category": "دروع تكريم",
+   "name": "كريستال درع BX-14",
+   "images": [
+    {
+     "thumb": "images/img105-thumb.jpg",
+     "full": "images/img105-full.jpg"
+    }
+   ],
+   "code": "BX-14",
+   "raw": "190,000 ل.س",
+   "printed": "210,000 ل.س",
+   "qty": 50
   }
  ]
 }
