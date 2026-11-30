@@ -467,6 +467,14 @@
             color: var(--color-kiwi-dark);
         }
 
+        .price-note {
+            flex-basis: 100%;
+            font-size: 0.7rem;
+            color: var(--color-ink);
+            opacity: 0.65;
+            font-weight: 600;
+        }
+
         /* Lightbox */
         .lightbox {
             position: fixed;
@@ -1182,6 +1190,7 @@
                         <div class="card-prices">
                             ${p.raw ? `<span class="price-pill price-raw">خام: ${p.raw}</span>` : ''}
                             ${p.printed ? `<span class="price-pill price-printed">مطبوع: ${p.printed}</span>` : ''}
+                            ${(p.raw || p.printed) ? `<div class="price-note">×100 — السعر لـ 100 قطعة</div>` : ''}
                         </div>
                     </div>
                 `;
@@ -1333,6 +1342,7 @@
             let pricesHtml = '';
             if (p.raw) pricesHtml += `<span class="price-pill price-raw">خام: ${p.raw}</span>`;
             if (p.printed) pricesHtml += `<span class="price-pill price-printed">مطبوع: ${p.printed}</span>`;
+            if (p.raw || p.printed) pricesHtml += `<div class="price-note">×100 — السعر لـ 100 قطعة</div>`;
             lbPrices.innerHTML = pricesHtml;
 
             updateLightboxFavState(p.id);
