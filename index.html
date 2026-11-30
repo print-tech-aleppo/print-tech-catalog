@@ -1175,6 +1175,7 @@
                 card.dataset.id = p.id;
                 
                 const thumb = p.images && p.images[0] ? p.images[0].thumb : '';
+                const qty = p.category === 'باكجات دعاية' ? 50 : 100;
                 
                 card.innerHTML = `
                     <button class="btn-fav ${isFav ? 'active' : ''}" data-id="${p.id}" aria-label="المفضلة" onclick="toggleFav(event, '${p.id}')">
@@ -1190,7 +1191,7 @@
                         <div class="card-prices">
                             ${p.raw ? `<span class="price-pill price-raw">خام: ${p.raw}</span>` : ''}
                             ${p.printed ? `<span class="price-pill price-printed">مطبوع: ${p.printed}</span>` : ''}
-                            ${(p.raw || p.printed) ? `<div class="price-note">×100 — السعر لـ 100 قطعة</div>` : ''}
+                            ${(p.raw || p.printed) ? `<div class="price-note">×${qty} — السعر لـ ${qty} قطعة</div>` : ''}
                         </div>
                     </div>
                 `;
@@ -1340,9 +1341,10 @@
             lbDesc.textContent = p.contents || '';
             
             let pricesHtml = '';
+            const lbQty = p.category === 'باكجات دعاية' ? 50 : 100;
             if (p.raw) pricesHtml += `<span class="price-pill price-raw">خام: ${p.raw}</span>`;
             if (p.printed) pricesHtml += `<span class="price-pill price-printed">مطبوع: ${p.printed}</span>`;
-            if (p.raw || p.printed) pricesHtml += `<div class="price-note">×100 — السعر لـ 100 قطعة</div>`;
+            if (p.raw || p.printed) pricesHtml += `<div class="price-note">×${lbQty} — السعر لـ ${lbQty} قطعة</div>`;
             lbPrices.innerHTML = pricesHtml;
 
             updateLightboxFavState(p.id);
