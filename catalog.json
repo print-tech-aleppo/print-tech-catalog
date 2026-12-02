@@ -452,7 +452,9 @@
      "thumb": "images/img041-thumb.jpg",
      "full": "images/img041-full.jpg"
     }
-   ]
+   ],
+   "raw": "12,500 ل.س",
+   "printed": "18,000 ل.س"
   },
   {
    "id": "p35",
@@ -463,7 +465,9 @@
      "thumb": "images/img042-thumb.jpg",
      "full": "images/img042-full.jpg"
     }
-   ]
+   ],
+   "raw": "12,500 ل.س",
+   "printed": "18,000 ل.س"
   },
   {
    "id": "p36",
