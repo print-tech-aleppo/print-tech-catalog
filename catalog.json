@@ -1198,6 +1198,63 @@
    "raw": "190,000 ل.س",
    "printed": "210,000 ل.س",
    "qty": 50
+  },
+  {
+   "id": "p97",
+   "category": "باكجات دعاية",
+   "name": "باكج دعاية NP1491",
+   "images": [
+    {
+     "thumb": "images/img106-thumb.jpg",
+     "full": "images/img106-full.jpg"
+    },
+    {
+     "thumb": "images/img107-thumb.jpg",
+     "full": "images/img107-full.jpg"
+    },
+    {
+     "thumb": "images/img108-thumb.jpg",
+     "full": "images/img108-full.jpg"
+    },
+    {
+     "thumb": "images/img109-thumb.jpg",
+     "full": "images/img109-full.jpg"
+    }
+   ],
+   "contents": "دفتر ـ قلم",
+   "code": "NP1491",
+   "raw": "680 ل.س",
+   "printed": "780 ل.س"
+  },
+  {
+   "id": "p98",
+   "category": "باكجات دعاية",
+   "name": "باكج دعاية NP1475",
+   "images": [
+    {
+     "thumb": "images/img110-thumb.jpg",
+     "full": "images/img110-full.jpg"
+    }
+   ],
+   "contents": "دفتر ـ قلم",
+   "code": "NP1475",
+   "raw": "680 ل.س",
+   "printed": "780 ل.س"
+  },
+  {
+   "id": "p99",
+   "category": "باكجات دعاية",
+   "name": "باكج دعاية BE 01",
+   "images": [
+    {
+     "thumb": "images/img111-thumb.jpg",
+     "full": "images/img111-full.jpg"
+    }
+   ],
+   "contents": "قلم معدن ـ بورتكليه معدن",
+   "code": "BE 01",
+   "raw": "280 ل.س",
+   "printed": "350 ل.س"
   }
  ]
 }
