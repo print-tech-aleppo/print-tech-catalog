@@ -754,7 +754,8 @@
      "thumb": "images/img070-thumb.jpg",
      "full": "images/img070-full.jpg"
     }
-   ]
+   ],
+   "printed": "A6: 5,000 ل.س — A5: 10,000 ل.س"
   },
   {
    "id": "p63",
@@ -847,7 +848,9 @@
      "thumb": "images/img078-thumb.jpg",
      "full": "images/img078-full.jpg"
     }
-   ]
+   ],
+   "raw": "375,000 ل.س",
+   "printed": "400,000 ل.س"
   },
   {
    "id": "p69",
@@ -858,7 +861,9 @@
      "thumb": "images/img079-thumb.jpg",
      "full": "images/img079-full.jpg"
     }
-   ]
+   ],
+   "raw": "375,000 ل.س",
+   "printed": "400,000 ل.س"
   },
   {
    "id": "p70",
@@ -869,7 +874,9 @@
      "thumb": "images/img080-thumb.jpg",
      "full": "images/img080-full.jpg"
     }
-   ]
+   ],
+   "raw": "375,000 ل.س",
+   "printed": "400,000 ل.س"
   },
   {
    "id": "p71",
@@ -880,7 +887,9 @@
      "thumb": "images/img081-thumb.jpg",
      "full": "images/img081-full.jpg"
     }
-   ]
+   ],
+   "raw": "375,000 ل.س",
+   "printed": "400,000 ل.س"
   },
   {
    "id": "p72",
@@ -1210,7 +1219,9 @@
      "thumb": "images/img103-thumb.jpg",
      "full": "images/img103-full.jpg"
     }
-   ]
+   ],
+   "raw": "375,000 ل.س",
+   "printed": "400,000 ل.س"
   },
   {
    "id": "p95",
@@ -1407,8 +1418,8 @@
     }
    ],
    "code": "W 1200",
-   "raw": "265,000 ل.س",
-   "printed": "295,000 ل.س"
+   "raw": "300,000 ل.س",
+   "printed": "325,000 ل.س"
   },
   {
    "id": "p107",
