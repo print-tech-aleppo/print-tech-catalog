@@ -1409,6 +1409,102 @@
    "code": "W 1200",
    "raw": "265,000 ل.س",
    "printed": "295,000 ل.س"
+  },
+  {
+   "id": "p107",
+   "category": "أكياس",
+   "name": "كيس فازلين صغير",
+   "images": [
+    {
+     "thumb": "images/img060-thumb.jpg",
+     "full": "images/img060-full.jpg"
+    }
+   ],
+   "printed": "6,000 ل.س"
+  },
+  {
+   "id": "p108",
+   "category": "أكياس",
+   "name": "كيس فازلين وسط",
+   "images": [
+    {
+     "thumb": "images/img061-thumb.jpg",
+     "full": "images/img061-full.jpg"
+    }
+   ],
+   "printed": "8,000 ل.س"
+  },
+  {
+   "id": "p109",
+   "category": "أكياس",
+   "name": "كيس فازلين كبير",
+   "images": [
+    {
+     "thumb": "images/img062-thumb.jpg",
+     "full": "images/img062-full.jpg"
+    }
+   ],
+   "printed": "9,000 ل.س"
+  },
+  {
+   "id": "p110",
+   "category": "أكياس",
+   "name": "كيس فازلين جامبو",
+   "images": [
+    {
+     "thumb": "images/img063-thumb.jpg",
+     "full": "images/img063-full.jpg"
+    }
+   ],
+   "printed": "10,000 ل.س"
+  },
+  {
+   "id": "p111",
+   "category": "أكياس",
+   "name": "كيس فازلين صغير مع تني",
+   "images": [
+    {
+     "thumb": "images/img064-thumb.jpg",
+     "full": "images/img064-full.jpg"
+    }
+   ],
+   "printed": "6,500 ل.س"
+  },
+  {
+   "id": "p112",
+   "category": "أكياس",
+   "name": "كيس فازلين وسط مع تني",
+   "images": [
+    {
+     "thumb": "images/img060-thumb.jpg",
+     "full": "images/img060-full.jpg"
+    }
+   ],
+   "printed": "8,500 ل.س"
+  },
+  {
+   "id": "p113",
+   "category": "أكياس",
+   "name": "كيس فازلين كبير مع تني",
+   "images": [
+    {
+     "thumb": "images/img061-thumb.jpg",
+     "full": "images/img061-full.jpg"
+    }
+   ],
+   "printed": "9,500 ل.س"
+  },
+  {
+   "id": "p114",
+   "category": "أكياس",
+   "name": "كيس فازلين جامبو مع تني",
+   "images": [
+    {
+     "thumb": "images/img062-thumb.jpg",
+     "full": "images/img062-full.jpg"
+    }
+   ],
+   "printed": "10,500 ل.س"
   }
  ]
 }
