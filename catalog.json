@@ -619,17 +619,6 @@
    "printed": "20,000 ل.س"
   },
   {
-   "id": "p47",
-   "category": "أقلام",
-   "name": "قلم حبر فاخر أسود وذهبي",
-   "images": [
-    {
-     "thumb": "images/img054-thumb.jpg",
-     "full": "images/img054-full.jpg"
-    }
-   ]
-  },
-  {
    "id": "p48",
    "category": "أقلام",
    "name": "طقم قلم وميدالية بعلبة هدايا",
@@ -652,28 +641,6 @@
    ],
    "raw": "1,500 ل.س",
    "printed": "2,000 ل.س"
-  },
-  {
-   "id": "p50",
-   "category": "أقلام",
-   "name": "أقلام معدنية — 3 ألوان",
-   "images": [
-    {
-     "thumb": "images/img057-thumb.jpg",
-     "full": "images/img057-full.jpg"
-    }
-   ]
-  },
-  {
-   "id": "p51",
-   "category": "أقلام",
-   "name": "أقلام ملونة — 4 ألوان",
-   "images": [
-    {
-     "thumb": "images/img058-thumb.jpg",
-     "full": "images/img058-full.jpg"
-    }
-   ]
   },
   {
    "id": "p53",
@@ -1220,19 +1187,6 @@
    "printed": "10,000 ل.س"
   },
   {
-   "id": "p92",
-   "category": "أقلام",
-   "name": "قلم موديل 231",
-   "images": [
-    {
-     "thumb": "images/img101-thumb.jpg",
-     "full": "images/img101-full.jpg"
-    }
-   ],
-   "contents": "قلم معدني فضي نحيف",
-   "code": "231"
-  },
-  {
    "id": "p93",
    "category": "أقلام",
    "name": "قلم موديل 835",
@@ -1382,6 +1336,10 @@
     {
      "thumb": "images/img116-thumb.jpg",
      "full": "images/img116-full.jpg"
+    },
+    {
+     "thumb": "images/img054-thumb.jpg",
+     "full": "images/img054-full.jpg"
     }
    ],
    "code": "038",
@@ -1391,11 +1349,15 @@
   {
    "id": "p103",
    "category": "أقلام",
-   "name": "قلم معدن مع غطاء 036",
+   "name": "قلم معدن مع غطاء 036 — 3 ألوان",
    "images": [
     {
      "thumb": "images/img117-thumb.jpg",
      "full": "images/img117-full.jpg"
+    },
+    {
+     "thumb": "images/img057-thumb.jpg",
+     "full": "images/img057-full.jpg"
     }
    ],
    "code": "036",
@@ -1410,6 +1372,10 @@
     {
      "thumb": "images/img118-thumb.jpg",
      "full": "images/img118-full.jpg"
+    },
+    {
+     "thumb": "images/img058-thumb.jpg",
+     "full": "images/img058-full.jpg"
     }
    ],
    "code": "037",
