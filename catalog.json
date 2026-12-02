@@ -643,61 +643,6 @@
    "printed": "2,000 ل.س"
   },
   {
-   "id": "p53",
-   "category": "أكياس",
-   "name": "كيس فازلين بيج",
-   "images": [
-    {
-     "thumb": "images/img060-thumb.jpg",
-     "full": "images/img060-full.jpg"
-    }
-   ]
-  },
-  {
-   "id": "p54",
-   "category": "أكياس",
-   "name": "كيس فازلين أبيض",
-   "images": [
-    {
-     "thumb": "images/img061-thumb.jpg",
-     "full": "images/img061-full.jpg"
-    }
-   ]
-  },
-  {
-   "id": "p55",
-   "category": "أكياس",
-   "name": "كيس فازلين أصفر",
-   "images": [
-    {
-     "thumb": "images/img062-thumb.jpg",
-     "full": "images/img062-full.jpg"
-    }
-   ]
-  },
-  {
-   "id": "p56",
-   "category": "أكياس",
-   "name": "كيس فازلين أسود",
-   "images": [
-    {
-     "thumb": "images/img063-thumb.jpg",
-     "full": "images/img063-full.jpg"
-    }
-   ]
-  },
-  {
-   "id": "p57",
-   "category": "أكياس",
-   "name": "كيس فازلين أزرق",
-   "images": [
-    {
-     "thumb": "images/img064-thumb.jpg",
-     "full": "images/img064-full.jpg"
-    }
-   ]
-  },
-  {
    "id": "p58",
    "category": "إكسسوارات مكتبية",
    "name": "تقويم مكتب 2027 مع حامل بطاقات",
