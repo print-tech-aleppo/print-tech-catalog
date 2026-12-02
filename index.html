@@ -1356,6 +1356,28 @@
         });
 
         // Lightbox Logic
+        let lightboxLoadToken = 0;
+
+        function setLightboxImage(imgObj) {
+            lightboxLoadToken++;
+            const token = lightboxLoadToken;
+            if (!imgObj) {
+                lbImg.removeAttribute('src');
+                return;
+            }
+            // Show cached thumbnail immediately so previous product image never lingers
+            lbImg.src = imgObj.thumb || imgObj.full || '';
+            if (imgObj.full && imgObj.full !== imgObj.thumb) {
+                const preloader = new Image();
+                preloader.onload = () => {
+                    if (token === lightboxLoadToken && lightbox.classList.contains('active')) {
+                        lbImg.src = imgObj.full;
+                    }
+                };
+                preloader.src = imgObj.full;
+            }
+        }
+
         window.openLightbox = function(id) {
             // Find index in currently filtered array, or fallback to allProducts if deep linked and not in filter
             let idx = filteredProducts.findIndex(p => p.id === id);
@@ -1380,10 +1402,12 @@
         };
 
         function closeLightbox() {
+            lightboxLoadToken++;
             lightbox.classList.remove('active');
             document.body.style.overflow = '';
             currentLightboxIndex = -1;
             lbImg.classList.remove('zoomed');
+            lbImg.removeAttribute('src');
             history.replaceState(null, null, window.location.pathname + window.location.search);
             
             // Re-filter if we closed in favorites tab to clean up removed items
@@ -1391,12 +1415,17 @@
         }
 
         document.getElementById('lbClose').addEventListener('click', closeLightbox);
+        lbBody.addEventListener('click', (e) => {
+            if (e.target === lbBody || e.target.classList.contains('lightbox-img-container')) {
+                closeLightbox();
+            }
+        });
         
         function showLbImage(i) {
             const p = filteredProducts[currentLightboxIndex];
             if (!p || !p.images || !p.images[i]) return;
             currentLightboxImg = i;
-            lbImg.src = p.images[i].full;
+            setLightboxImage(p.images[i]);
             lbImg.classList.remove('zoomed');
             lbCounter.textContent = p.images.length > 1 ? `صورة ${i + 1} من ${p.images.length}` : '';
             lbThumbs.querySelectorAll('.lb-thumb').forEach((t, ti) => t.classList.toggle('active', ti === i));
@@ -1417,7 +1446,7 @@
                 });
             }
             lbCounter.textContent = p.images && p.images.length > 1 ? `صورة 1 من ${p.images.length}` : '';
-            lbImg.src = p.images && p.images[0] ? p.images[0].full : '';
+            setLightboxImage(p.images && p.images[0] ? p.images[0] : null);
             lbImg.classList.remove('zoomed');
             lbTitle.textContent = p.name;
             lbCategory.textContent = p.category;

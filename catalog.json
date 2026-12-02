@@ -728,13 +728,16 @@
   {
    "id": "p64",
    "category": "دروع تكريم",
-   "name": "درع تكريم ذهبي مزخرف",
+   "name": "علبة درع خشب قنطرة اسود",
    "images": [
     {
      "thumb": "images/img073-thumb.jpg",
      "full": "images/img073-full.jpg"
     }
-   ]
+   ],
+   "code": "SD43083",
+   "raw": "210,000 ل.س",
+   "printed": "240,000 ل.س"
   },
   {
    "id": "p65",
@@ -782,7 +785,9 @@
      "thumb": "images/img077-thumb.jpg",
      "full": "images/img077-full.jpg"
     }
-   ]
+   ],
+   "raw": "80,000 ل.س",
+   "printed": "100,000 ل.س"
   },
   {
    "id": "p68",
@@ -868,7 +873,9 @@
      "thumb": "images/img086-thumb.jpg",
      "full": "images/img086-full.jpg"
     }
-   ]
+   ],
+   "raw": "125,000 ل.س",
+   "printed": "145,000 ل.س"
   },
   {
    "id": "p74",
