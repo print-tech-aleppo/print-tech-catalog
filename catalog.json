@@ -705,7 +705,7 @@
   {
    "id": "p63",
    "category": "دروع تكريم",
-   "name": "علبة درع خشب مستطيل عسلي",
+   "name": "علبة درع خشب مستطيل عسلي SD43081",
    "images": [
     {
      "thumb": "images/img071-thumb.jpg",
@@ -721,14 +721,14 @@
     }
    ],
    "code": "SD43081",
-   "raw": "1,750 ل.س",
-   "printed": "1,950 ل.س",
+   "raw": "2,080 ل.س",
+   "printed": "2,300 ل.س",
    "qty": 50
   },
   {
    "id": "p64",
    "category": "دروع تكريم",
-   "name": "علبة درع خشب قنطرة اسود",
+   "name": "علبة درع خشب قنطرة اسود SD43083",
    "images": [
     {
      "thumb": "images/img073-thumb.jpg",
@@ -736,13 +736,13 @@
     }
    ],
    "code": "SD43083",
-   "raw": "2,100 ل.س",
-   "printed": "2,400 ل.س"
+   "raw": "2,400 ل.س",
+   "printed": "2,650 ل.س"
   },
   {
    "id": "p65",
    "category": "دروع تكريم",
-   "name": "علبة درع خشب شبه منحرف بني",
+   "name": "علبة درع خشب شبه منحرف بني SD43080",
    "images": [
     {
      "thumb": "images/img074-thumb.jpg",
@@ -754,23 +754,24 @@
     }
    ],
    "code": "SD43080",
-   "raw": "1,900 ل.س",
-   "printed": "2,100 ل.س",
+   "raw": "2,250 ل.س",
+   "printed": "2,480 ل.س",
    "qty": 50
   },
   {
    "id": "p66",
    "category": "دروع تكريم",
-   "name": "درع تكريم دائري ذهبي",
+   "name": "علبة درع خشب بوردوه صحن نحاس صغير SD43085",
    "images": [
     {
      "thumb": "images/img075-thumb.jpg",
      "full": "images/img075-full.jpg"
     }
    ],
-   "raw": "1,000 ل.س",
-   "printed": "1,250 ل.س",
-   "qty": 50
+   "raw": "1,350 ل.س",
+   "printed": "1,600 ل.س",
+   "qty": 50,
+   "code": "SD43085"
   },
   {
    "id": "p67",
@@ -792,54 +793,58 @@
   {
    "id": "p68",
    "category": "لوحات اسمية",
-   "name": "لوحة اسمية خشبية بقاعدة ذهبية",
+   "name": "لوحة خشب اسمية W1510",
    "images": [
     {
      "thumb": "images/img078-thumb.jpg",
      "full": "images/img078-full.jpg"
     }
    ],
-   "raw": "3,750 ل.س",
-   "printed": "4,000 ل.س"
+   "raw": "3,500 ل.س",
+   "printed": "3,750 ل.س",
+   "code": "W1510"
   },
   {
    "id": "p69",
    "category": "لوحات اسمية",
-   "name": "لوحة اسمية رخام بني",
+   "name": "لوحة اسمية خشب مع أقلام W1509",
    "images": [
     {
      "thumb": "images/img079-thumb.jpg",
      "full": "images/img079-full.jpg"
     }
    ],
-   "raw": "3,750 ل.س",
-   "printed": "4,000 ل.س"
+   "raw": "3,850 ل.س",
+   "printed": "4,100 ل.س",
+   "code": "W1509"
   },
   {
    "id": "p70",
    "category": "لوحات اسمية",
-   "name": "لوحة اسمية خشبية سوداء مع ساعة",
+   "name": "لوحة اسمية خشب اسود مع ساعة W1506",
    "images": [
     {
      "thumb": "images/img080-thumb.jpg",
      "full": "images/img080-full.jpg"
     }
    ],
-   "raw": "3,750 ل.س",
-   "printed": "4,000 ل.س"
+   "raw": "3,500 ل.س",
+   "printed": "3,750 ل.س",
+   "code": "W1506"
   },
   {
    "id": "p71",
    "category": "لوحات اسمية",
-   "name": "لوحة اسمية رخام أسود",
+   "name": "لوحة اسمية خشب اسود مع كاسة أقلام W1508",
    "images": [
     {
      "thumb": "images/img081-thumb.jpg",
      "full": "images/img081-full.jpg"
     }
    ],
-   "raw": "3,750 ل.س",
-   "printed": "4,000 ل.س"
+   "raw": "3,850 ل.س",
+   "printed": "4,100 ل.س",
+   "code": "W1508"
   },
   {
    "id": "p72",
@@ -858,12 +863,14 @@
      "thumb": "images/img084-thumb.jpg",
      "full": "images/img084-full.jpg"
     }
-   ]
+   ],
+   "raw": "1,280 ل.س",
+   "printed": "1,500 ل.س"
   },
   {
    "id": "p73",
    "category": "دروع تكريم",
-   "name": "درع تكريم جلد بيج",
+   "name": "علبة درع جلد دفتر SD1514 / SD1515",
    "images": [
     {
      "thumb": "images/img085-thumb.jpg",
@@ -874,8 +881,9 @@
      "full": "images/img086-full.jpg"
     }
    ],
-   "raw": "1,250 ل.س",
-   "printed": "1,450 ل.س"
+   "raw": "1,280 ل.س",
+   "printed": "1,500 ل.س",
+   "code": "SD1514 / SD1515"
   },
   {
    "id": "p74",
@@ -1165,15 +1173,16 @@
   {
    "id": "p94",
    "category": "لوحات اسمية",
-   "name": "لوحة اسمية مكتبية مع قلمين ذهبيين",
+   "name": "لوحة اسمية خشب عسلي مع أقلام W1507",
    "images": [
     {
      "thumb": "images/img103-thumb.jpg",
      "full": "images/img103-full.jpg"
     }
    ],
-   "raw": "3,750 ل.س",
-   "printed": "4,000 ل.س"
+   "raw": "3,500 ل.س",
+   "printed": "3,750 ل.س",
+   "code": "W1507"
   },
   {
    "id": "p95",
@@ -1265,16 +1274,16 @@
   {
    "id": "p100",
    "category": "دروع تكريم",
-   "name": "علبة درع خشب صحن نحاس دائري",
+   "name": "علبة درع خشب صحن نحاس دائري SD1516",
    "images": [
     {
      "thumb": "images/img114-thumb.jpg",
      "full": "images/img114-full.jpg"
     }
    ],
-   "code": "SD43084",
-   "raw": "2,650 ل.س",
-   "printed": "2,950 ل.س",
+   "code": "SD1516",
+   "raw": "2,700 ل.س",
+   "printed": "3,050 ل.س",
    "qty": 50
   },
   {
@@ -1370,8 +1379,8 @@
     }
    ],
    "code": "W 1200",
-   "raw": "3,000 ل.س",
-   "printed": "3,250 ل.س"
+   "raw": "3,200 ل.س",
+   "printed": "3,450 ل.س"
   },
   {
    "id": "p107",
@@ -1468,6 +1477,48 @@
     }
    ],
    "printed": "105 ل.س"
+  },
+  {
+   "id": "p115",
+   "category": "دروع تكريم",
+   "name": "علبة درع خشب قنطرة بني SD1521",
+   "images": [
+    {
+     "thumb": "images/img121-thumb.jpg",
+     "full": "images/img121-full.jpg"
+    }
+   ],
+   "code": "SD1521",
+   "raw": "1,900 ل.س",
+   "printed": "2,150 ل.س"
+  },
+  {
+   "id": "p116",
+   "category": "دروع تكريم",
+   "name": "علبة درع خشب مستطيل طولي بني W1514",
+   "images": [
+    {
+     "thumb": "images/img122-thumb.jpg",
+     "full": "images/img122-full.jpg"
+    }
+   ],
+   "code": "W1514",
+   "raw": "2,700 ل.س",
+   "printed": "2,950 ل.س"
+  },
+  {
+   "id": "p117",
+   "category": "دروع تكريم",
+   "name": "علبة درع خشب مستطيل عرضي بني SD1513",
+   "images": [
+    {
+     "thumb": "images/img123-thumb.jpg",
+     "full": "images/img123-full.jpg"
+    }
+   ],
+   "code": "SD1513",
+   "raw": "2,700 ل.س",
+   "printed": "2,950 ل.س"
   }
  ]
 }
